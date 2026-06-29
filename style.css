@@ -1,0 +1,2146 @@
+/*==================================================
+RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Segoe UI",sans-serif;
+
+    color:#1e293b;
+
+    background:linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f8fbff 50%,
+        #eef8ff 100%
+    );
+
+    overflow-x:hidden;
+}
+
+
+/*==================================================
+AURORA BACKGROUND
+==================================================*/
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    left:-250px;
+    top:-250px;
+
+    background:#38bdf8;
+
+    opacity:.18;
+
+    filter:blur(180px);
+
+    border-radius:50%;
+
+    z-index:-2;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    right:-250px;
+    bottom:-250px;
+
+    background:#2563eb;
+
+    opacity:.14;
+
+    filter:blur(190px);
+
+    border-radius:50%;
+
+    z-index:-2;
+
+}
+
+
+/*==================================================
+HEADINGS
+==================================================*/
+
+h2{
+
+    font-size: 42px;         /* Оптимальный размер, чтобы текст не был гигантским */
+    font-weight: 650;        /* Делаем шрифт чуть мягче (не супер-жирный) */
+    line-height: 1.3;        /* Увеличиваем расстояние между строками, чтобы текст легко читался */
+    color: #0f3b82;          /* Ваш глубокий синий цвет */
+    margin-top: 0;           /* Убираем лишний верхний отступ после удаления старой надписи */
+    margin-bottom: 20px;     /* Аккуратный отступ до текста-описания снизу */
+    letter-spacing: -0.5px;  /* Слегка сближаем буквы для более стильного европейского вида */
+}
+
+.section-text{
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:20px;
+
+    margin-bottom:60px;
+
+}
+
+.logo {
+    text-decoration: none; /* Убирает подчеркивание */
+    color: #0f3b82;        /* Ваш фирменный синий цвет */
+    font-weight: 700;      /* Жирный шрифт */
+    font-size: 33px; /* Увеличиваем размер (было примерно 18px) */
+    letter-spacing: -0.5px; /* Делает логотип более стильным */
+}
+
+
+/*==================================================
+SECTION
+==================================================*/
+
+section{
+
+    position:relative;
+
+    padding:45px 8%;
+
+}
+
+section::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:0;
+
+    transform:translateX(-50%);
+
+    width:160px;
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #38bdf8,
+        transparent
+    );
+
+}
+
+
+/*==================================================
+HEADER
+==================================================*/
+
+header{
+
+    position:fixed;
+
+    top:18px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:min(1180px,94%);
+
+    height:72px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 28px;
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(22px);
+
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.55);
+
+    border-radius:22px;
+
+    box-shadow:
+        0 12px 35px rgba(15,59,130,.10);
+
+    z-index:9999;
+
+    transition:.35s;
+
+}
+
+header h1{
+
+    font-size:30px;
+
+    font-weight:800;
+
+    color:#123c8d;
+
+    letter-spacing:-.5px;
+
+}
+
+nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#24446f;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+nav a:hover{
+
+    color:#0ea5e9;
+
+}
+
+.menu-toggle{
+
+    display:none;
+
+    flex-direction:column;
+
+    gap:6px;
+
+    cursor:pointer;
+
+}
+
+.menu-toggle span{
+
+    width:28px;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:#123c8d;
+
+    transition:.3s;
+
+}
+
+
+/*==================================================
+BUTTONS Записаться
+==================================================*/
+
+button{
+
+     width: 100%;             /* Кнопка растягивается по ширине полей ввода */
+    padding: 16px 0;         /* Увеличиваем высоту кнопки (было слишком узко) */
+    font-size: 18px;         /* Делаем текст крупнее и читабельнее */
+    font-weight: 600;        /* Делаем текст полужирным */
+    color: #ffffff;          /* Белый цвет текста */
+    
+    /* Сохраняем ваш красивый градиентный фон */
+    background: linear-gradient(90deg, #b055ff, #00b0ff); 
+    
+    border: none;            /* Убираем стандартную рамку */
+    border-radius: 8px;      /* Аккуратно скругляем углы в стиль полей ввода */
+    cursor: pointer;
+    transition: all 0.3s ease; /* Плавность эффектов */
+    box-shadow: 0 4px 15px rgba(0, 176, 255, 0.2); /* Легкое цветное свечение под кнопкой */
+
+}
+
+button:hover{
+
+    opacity: 0.9;            /* Кнопка станет чуть-чуть ярче/насыщеннее */
+    transform: translateY(-1px); /* Слегка приподнимается */
+    box-shadow: 0 6px 20px rgba(0, 176, 255, 0.35); /* Тень становится глубже */
+
+}
+
+
+/*==================================================
+HERO
+==================================================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:60px;
+
+    padding:160px 8% 100px;
+
+    background:
+    linear-gradient(
+        rgba(255,255,255,.45),
+        rgba(255,255,255,.35)
+    ),
+    url("dentist-hero.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    width: 48%;
+    max-width: 620px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(255,255,255,.38);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 35px;
+
+    padding: 55px;
+}
+
+.hero h2{
+
+    text-align:left;
+
+    font-size:60px;
+
+    margin-bottom:25px;
+
+    line-height:1.1;
+
+}
+
+.hero p{
+
+    font-size:23px;
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.hero button{
+
+    padding:20px 55px;
+
+    font-size:22px;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+}
+
+.hero-image img{
+
+    width:100%;
+    max-width:520px;
+
+    border-radius:30px;
+
+    object-fit:cover;
+
+    filter:drop-shadow(0 30px 50px rgba(0,0,0,.18));
+
+    animation:floatDoctor 5s ease-in-out infinite;
+
+}
+
+/* ======================================================
+   ABOUT О докторе
+====================================================== */
+/* Главный контейнер заставляет левую и правую часть встать в один ряд */
+.about-text-column h3 {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    color: #0f3b82 !important; /* Ваш фирменный синий */
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+    text-align: left !important;
+}
+
+/* Подпись под именем */
+.doctor-badge {
+    display: inline-block !important;
+    color: #0f3b82 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    margin-bottom: 15px !important;
+    opacity: 0.8;
+}
+
+/* Слоган курсивом */
+   .about-text-column .subtitle {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    color: #0f3b82 !important; /* Ваш фирменный синий, чтобы цитата выделялась */
+    font-style: italic !important;
+    font-weight: 500 !important;
+    margin-top: 10px !important;
+    margin-bottom: 25px !important;
+    text-align: left !important;
+}
+
+/* ОСНОВНОЙ ТЕКТС: Полное копирование стиля нижнего блока */
+.about-text-column .description {
+    font-size: 15px !important;
+    line-height: 1.6 !important; /* Удобный и легкий межстрочный интервал */
+    color: #64748b !important; /* Тот самый цвет текста из карточек преимуществ */
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    text-align: left !important;
+}
+
+/* Блок "Основные направления" */
+.specialties-block {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: #64748b !important;
+    border-left: 3px solid #0ea5e9 !important; /* Синий маркер слева */
+    padding-left: 15px !important;
+    margin-top: 0 !important;
+    margin-bottom: 30px !important;
+    text-align: left !important;
+}
+
+/* Выделение слов внутри направлений */
+.specialties-block strong {
+    color: #0f3b82 !important;
+    font-weight: 700 !important;
+}
+/* Правая колонка с карточками занимает 40% ширины */
+.about-cards-column {
+    flex: 0 0 40% !important;
+    max-width: 40% !important;
+    display: flex !important;
+    flex-direction: column !important; /* Карточки внутри своей колонки идут в столбик */
+    gap: 20px !important;
+}
+
+/* Стилизация карточек */
+.stat-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 59, 130, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 20px 24px !important;
+    display: flex !important;
+    align-items: center !important; /* Иконка и цифры строго на одной линии */
+    gap: 20px !important;
+    box-shadow: 0 10px 25px rgba(0, 34, 85, 0.03) !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.stat-icon {
+    width: 52px !important;
+    height: 52px !important;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-size: 24px !important;
+    flex-shrink: 0 !important;
+}
+
+.stat-info {
+    text-align: left !important;
+}
+.stat-info h4 {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    color: #0f3b82 !important;
+    margin: 0 !important;
+}
+.stat-info p {
+    font-size: 14px !important;
+    color: #64748b !important;
+    margin: 4px 0 0 0 !important;
+}
+/* ======================================================
+   МАГИЯ: ПРЕМИУМ-КНОПКА "ПОЛУЧИТЬ КОНСУЛЬТАЦИЮ"
+====================================================== */
+.consult-btn {
+    /* МАГИЯ: Включаем блочный режим, чтобы браузер начал видеть отступы */
+    display: inline-block !important; 
+    
+    /* Делаем гарантированный БОЛЬШОЙ отступ сверху от текста до кнопки */
+    margin-top: 35px !important; 
+    margin-bottom: 10px !important;
+
+    /* Сохраняем её премиальный градиентный дизайн */
+    padding: 16px 36px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    text-decoration: none !important; /* Убираем подчеркивание */
+    background: linear-gradient(90deg, #b055ff, #00b0ff) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 6px 20px rgba(0, 176, 255, 0.25) !important;
+    transition: all 0.3s ease !important;
+    text-align: center !important;
+}
+
+/* Эффект при наведении мышки */
+.consult-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(0, 176, 255, 0.4) !important;
+}
+.consult-btn:active {
+    transform: translateY(0);
+}
+/* Правая сторона (столбик с карточками) */
+.about-cards-column {
+    flex: 1;
+    max-width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+/* ======================================================
+   STATS иконки о докторе справа
+====================================================== */
+
+/* Стили новых современных карточек (с сохранением вашего эффекта стекла) */
+.stat-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(15, 59, 130, 0.08);
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 10px 25px rgba(0, 34, 85, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Интерактивная анимация движения влево при наведении */
+.stat-card:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 15px 35px rgba(15, 59, 130, 0.12);
+}
+
+/* Стильные круглые градиентные иконки */
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    flex-shrink: 0;
+    box-shadow: 0 6px 15px rgba(14, 165, 233, 0.2);
+}
+
+/* Текст цифр и подписей */
+.stat-info h4 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f3b82;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.stat-info p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 4px 0 0 0;
+}
+/* Адаптивность для экранов телефонов */
+@media (max-width: 992px) {
+    .about-wrapper {
+        flex-direction: column;
+    }
+    .about-text-column, 
+    .about-cards-column {
+        max-width: 100%;
+    }
+}
+
+/* ======================================================
+   ADVANTAGES почему выбирают нас
+====================================================== */
+.advantages-section {
+    padding: 60px 8%;
+    background: #f8fbff; /* Оставляем ваш легкий фоновый оттенок */
+    text-align: center;
+}
+
+.advantages-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0f3b82; /* Фирменный глубокий синий */
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+/* СОВРЕМЕННАЯ СЕТКА: Автоматически делит 6 карточек на 3 колонки на ПК */
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px; /* Идеальные одинаковые зазоры между карточками */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ДИЗАЙН МОДНОЙ КАРТОЧКИ */
+.advantage-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(15, 59, 130, 0.06); /* Очень нежная синяя рамка */
+    border-radius: 24px; /* Мягкие скругленные углы в стиле сайта */
+    padding: 35px 30px;
+    text-align: left; /* Текст внутри карточки выравниваем по левому краю для читаемости */
+    box-shadow: 0 10px 30px rgba(0, 34, 85, 0.03); /* Воздушная незаметная тень */
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+                box-shadow 0.4s ease, 
+                border-color 0.4s ease;
+}
+
+/* ИНТЕРАКТИВНЫЙ ЭФФЕКТ ПРИ НАВЕДЕНИИ */
+.advantage-card:hover {
+    transform: translateY(-8px); /* Карточка плавно всплывает вверх */
+    border-color: rgba(15, 59, 130, 0.2); /* Рамка становится чуть ярче */
+    box-shadow: 0 20px 40px rgba(0, 34, 85, 0.08); /* Тень становится глубже */
+}
+
+/* КРУГЛЫЕ ИКОНКИ С ВАШИМ ГРАДИЕНТОМ */
+.advantage-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%; /* Превращаем квадратные иконки в ИДЕАЛЬНЫЕ КРУГИ */
+    font-size: 26px;
+    color: white;
+    
+    /* Сохраняем ваш красивый градиент */
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.2);
+}
+
+/* Заголовки преимуществ */
+.advantage-card h3 {
+    color: #0f3b82;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Описание преимуществ */
+.advantage-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6; /* Удобное расстояние между строчками */
+    margin: 0;
+}
+
+/* АДАПТИВНОСТЬ: На экранах смартфонов карточки перестроятся в один удобный столбик */
+@media (max-width: 768px) {
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+    .advantage-card {
+        padding: 25px 20px;
+    }
+}
+/* ======================================================
+   SERVICES Услуги
+====================================================== */
+.services {
+    padding: 60px 8%;
+    background: white;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0f3b82; /* Фирменный темно-синий */
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+/* ======================================================
+   CARD Карточки услуг
+====================================================== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Заставляет вставать в 3 колонки */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 35px 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(15, 59, 130, 0.06);
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(15, 59, 130, 0.15);
+    box-shadow: 0 20px 40px rgba(0, 34, 85, 0.08);
+}
+
+.card h3 {
+    color: #0f3b82; /* Поменяли на ваш глубокий синий */
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ======================================================
+   ICON Круглые градиентные иконки
+====================================================== */
+.icon {
+    width: 60px;  /* Делаем размер аккуратным, как в блоке преимуществ */
+    height: 60px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Меняем квадрат со скруглением на ИДЕАЛЬНЫЙ КРУГ */
+    border-radius: 50%; 
+    font-size: 26px;
+    color: white;
+    
+    /* Ваш сочный градиент */
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.2);
+}
+
+/* ======================================================
+   PRICE LIST (Современный прайс-лист)
+====================================================== */
+
+.price-section {
+    padding: 60px 8%;
+    background: #f8fbff; /* Чередуем фон: легкий светлый оттенок */
+    text-align: center;
+}
+
+.price-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0f3b82; /* Наш глубокий синий */
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+/* Общая большая карточка для всего прайса (Эффект матового стекла) */
+.price-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 24px;
+    padding: 10px 30px;
+    box-shadow: 0 15px 40px rgba(0, 34, 85, 0.03);
+}
+/* СТИЛЬ КАЖДОЙ СТРОКИ С ЦЕНОЙ */
+.price-row {
+    display: flex;
+    justify-content: space-between; /* Название слева, цена справа */
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(15, 59, 130, 0.06);
+}
+
+/* Убираем нижнюю линию у самого последнего пункта */
+.price-row:last-child {
+    border-bottom: none;
+}
+
+/* ЭФФЕКТ КРАСИВОЙ АНИМАЦИИ ПРИ НАВЕДЕНИИ КУРСОРА */
+.price-row:hover {
+    background: rgba(15, 59, 130, 0.03); /* Мягкая фирменная подсветка строки */
+    padding-left: 25px; /* Строка интерактивно и плавно сдвигается вправо */
+    padding-right: 25px;
+}
+.price-info {
+    text-align: left; /* ПРИНУДИТЕЛЬНО выравнивает весь текст по левому краю */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/* Левая часть строки: Название и описание */
+.price-info h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f3b82;
+    margin: 0 0 4px 0;
+    text-align: left; /* Дублируем для полной защиты от общего центра */
+}
+
+.price-info p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+    text-align: left; /* Дублируем для описания */
+}
+
+/* Правая часть строки: Блок самой цены */
+.price-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f3b82; /* Фирменный синий цвет цены */
+    white-space: nowrap; /* Защита от переноса валюты на новую строку */
+    background: rgba(15, 59, 130, 0.05); /* Легкая подложка под цену */
+    padding: 8px 16px;
+    border-radius: 30px; /* Превращаем в аккуратную овальную капсулу */
+    
+    transition: all 0.3s ease;
+}
+
+/* Анимация цены при наведении на строку */
+.price-row:hover .price-value {
+    background: #0f3b82; /* Капсула становится полностью синей */
+    color: #ffffff;      /* Текст цены внутри становится белым */
+    transform: scale(1.05); /* Цена слегка увеличивается, создавая акцент */
+}
+
+/* АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ */
+@media (max-width: 600px) {
+    .price-container {
+        padding: 10px 15px;
+    }
+    .price-row {
+        flex-direction: column; /* На смартфонах цена упадет под название */
+        align-items: flex-start;
+        gap: 12px;
+        padding: 20px 10px;
+    }
+    .price-row:hover {
+        padding-left: 10px; /* Отключаем боковой сдвиг на смартфонах */
+        padding-right: 10px;
+    }
+    .price-value {
+        align-self: flex-end; /* Цену на телефоне прижимаем к правому нижнему углу карточки */
+    }
+}
+/* ======================================================
+   BOOKING Запись на прием
+====================================================== */
+.booking-section {
+    padding: 60px 8%;
+    background: #ffffff;
+    text-align: center;
+}
+
+/* Синхронизируем заголовок с разделом "До и После" */
+.booking-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0f3b82; /* Фирменный глубокий синий */
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Подзаголовок в едином стиле с галереей */
+.booking-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* КАРТОЧКА ФОРМЫ: Идеальный компактный Bento-бокс */
+.premium-booking {
+    max-width: 450px; /* Компактная ширина, центрирующая форму */
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(15, 59, 130, 0.08); /* Нежная синеватая рамка */
+    border-radius: 24px; /* Фирменное скругление углов */
+    padding: 40px 35px;
+    box-shadow: 0 15px 40px rgba(0, 34, 85, 0.04); /* Легкая премиум-тень */
+}
+
+/* ЗАСТАВЛЯЕМ ПОЛЯ ВСТАТЬ В СТОЛБИК */
+.booking-field {
+    width: 100%;
+    margin-bottom: 20px; /* Красивые зазоры между полями */
+    text-align: left;
+}
+
+/* УЛЬТРАСОВРЕМЕННЫЙ ДИЗАЙН ПОЛЕЙ ВВОДА */
+.premium-booking input,
+.premium-booking select {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    height: 52px;
+    padding-left: 20px;
+    padding-right: 45px !important; /* Фиксированный красивый отступ справа */
+    font-size: 15px;
+    color: #334155;
+    background: #f8fbff;
+    border: 1px solid rgba(15, 59, 130, 0.08);
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+
+    /* МАГИЯ: Эта строчка полностью удаляет системную стрелку браузера */
+    -webkit-appearance: none; /* Для Safari и Chrome */
+    -moz-appearance: none;    /* Для Firefox */
+    appearance: none;         /* Универсальное свойство */
+}
+/* Интерактивный фокус: поле красиво подсвечивается */
+.premium-booking input:focus,
+.premium-booking select:focus {
+    background: #ffffff;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.1);
+}
+
+.premium-booking input::placeholder {
+    color: #94a3b8;
+}
+
+/* НОВАЯ КНОПКА ЗАПИСАТЬСЯ (Высокая, сочная, градиентная) */
+.booking-submit {
+    width: 100% !important;
+    height: 54px; /* Кнопка стала высокой и заметной */
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    
+    /* Ваш фирменный фиолетово-голубой градиент */
+    background: linear-gradient(90deg, #b055ff, #00b0ff); 
+    box-shadow: 0 6px 20px rgba(0, 176, 255, 0.25); /* Неоновое свечение */
+    
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+/* Эффект пружины при наведении на кнопку */
+.booking-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 176, 255, 0.45);
+    opacity: 0.95;
+}
+
+.booking-submit:active {
+    transform: translateY(0);
+}
+/* Делаем обертку поля базой для позиционирования */
+.booking-field {
+    position: relative; 
+}
+
+/* Рисуем новую аккуратную стрелочку ▼ */
+.booking-field:has(select)::after {
+    content: "▼";
+    font-size: 11px;
+    color: #0f3b82; /* Ваш фирменный синий цвет */
+    position: absolute;
+    right: 20px;   /* Отступ от правого края поля */
+    top: 50%;
+    transform: translateY(-50%); /* Центрируем строго посередине по вертикали */
+    pointer-events: none; /* Чтобы клик по стрелке открывал сам список */
+    z-index: 10;
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 480px) {
+    .premium-booking {
+        padding: 30px 20px;
+    }
+}
+/* ======================================================
+   GALLERY до и после
+====================================================== */
+
+#gallery{
+
+    background:white;
+    text-align:center;
+
+}
+
+#gallery h2{
+    margin-bottom: 10px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #0f3b82; /* Ваша фирменная палитра */
+}
+
+.gallery-text{
+    color: #64748b;
+    font-size: 16px; /* Делаем подзаголовок чуть аккуратнее */
+    margin-bottom: 40px; /* Уменьшаем отступ до слайдера */
+}
+
+
+/* ======================================================
+   BEFORE AFTER
+====================================================== */
+.compare-grid {
+    display: flex;
+    justify-content: center; /* Центрируем всю группу слайдеров */
+    align-items: center;
+    gap: 30px;              /* Одинаковые модные зазоры между карточками */
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;        /* Если экран узкий, слайдеры аккуратно перенесутся */
+}
+
+.compare {
+    position: relative;
+    width: 100%;
+    
+    /* НАСТРОЙКА КОМПАКТНОСТИ: Идеальный размер для сетки из 3-х штук */
+    max-width: 360px;       /* Было 680px */
+    height: 280px;          /* Было 420px */
+    
+    margin: 0;              /* Обнуляем старый margin-auto, так как зазоры делает сетка */
+    border-radius: 16px;    /* Ваше премиальное скругление */
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+    
+    /* Плавная пружинящая анимация при наведении курсора */
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+                box-shadow 0.4s ease;
+}
+
+/* Интерактивный эффект всплытия карточки при наведении мыши */
+.compare:hover {
+    transform: translateY(-6px); 
+    box-shadow: 0 20px 40px rgba(0, 34, 85, 0.12);
+}
+
+.compare img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.before-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%; /* Изначально шторка открыта наполовину */
+    height: 100%;
+    overflow: hidden;
+    z-index: 10; /* Вытаскиваем слой "До" поверх основной картинки "После" */
+}
+
+/* ВАЖНО: Этот параметр должен СТРОГО совпадать с max-width у .compare */
+.before-wrapper img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 360px !important;      /* Жесткая ширина карточки */
+    height: 280px !important;     /* Жесткая высота карточки */
+    max-width: none !important;
+    object-fit: cover !important; /* Защита от искажения пропорций */
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 3px;             /* Сделали разделительную линию чуть тоньше и изящнее */
+    height: 100%;
+    background: white;
+    cursor: ew-resize;
+    z-index: 20;
+}
+
+/* МИНИМАЛИСТИЧНЫЙ КРУЖОК ПОЛЗУНКА */
+.slider::after {
+    content: "↔";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    
+    /* Сделали размер кружка супер-компактным под новый масштаб */
+    width: 34px;            /* Было 46px */
+    height: 34px;           /* Было 46px */
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 16px;        /* Размер стрелочек внутри */
+    color: #0f3b82;         /* Ваш глубокий синий */
+    
+    border: 1.5px solid #0f3b82; 
+    box-shadow: 0 4px 10px rgba(0,0,0,.12);
+}
+
+/* АДАПТИВНОСТЬ: На телефонах слайдеры встанут обратно в аккуратный столбик */
+@media (max-width: 768px) {
+    .compare-grid {
+        gap: 20px;
+    }
+    .compare {
+        max-width: 100%;    /* Растянутся на ширину экрана телефона */
+        height: 250px;
+    }
+    .before-wrapper img {
+        width: 100vw;       /* Адаптация картинки под ширину мобильного экрана */
+    }
+}
+/* ======================================================
+   REVIEWS отзывы
+====================================================== */
+
+.testimonials-section {
+    padding: 60px 8%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.testimonials-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0f3b82; /* Фирменный глубокий синий */
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+/* СЕТКА: Ровно 3 колонки на ПК для 6 отзывов */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* СТИЛЬ СОВРЕМЕННОЙ КАРТОЧКИ */
+.review-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(15, 59, 130, 0.06);
+    border-radius: 24px; /* Ваше фирменное мягкое скругление */
+    padding: 35px 30px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 34, 85, 0.03);
+    
+    /* Вертикальное распределение: текст сверху, автор ВСЕГДА снизу карточки */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: auto;
+    min-height: 250px; /* Запас высоты под длинный текст */
+    
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 34, 85, 0.08);
+    border-color: rgba(15, 59, 130, 0.15);
+}
+
+/* Звездочки */
+.review-card .stars {
+    color: #ffb000; /* Благородный золотой цвет звезд */
+    font-size: 18px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+/* Текст отзыва */
+.review-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #64748b; /* Красивый серо-синий цвет текста */
+    margin: 0 0 25px 0;
+    flex-grow: 1; /* Растягивает блок, выравнивая низ */
+}
+
+/* НИЖНЯЯ ЧАСТЬ: Блок автора (Аватарка + Имя) */
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid rgba(15, 59, 130, 0.06); /* Изящная линия-разделитель */
+    padding-top: 15px;
+}
+
+/* КРУГЛАЯ СТИЛЬНАЯ АВАТАРКА */
+.reviewer-info .avatar {
+    width: 46px;
+    height: 46px;
+    background: #f0f5ff; /* Нежная светлая подложка */
+    border-radius: 50%;   /* Идеальный круг */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;       /* Размер эмодзи внутри круга */
+    flex-shrink: 0;
+}
+
+/* Если в будущем вместо эмодзи вставите фото через <img>: */
+.reviewer-info .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.reviewer-meta h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #0f3b82;
+    margin: 0;
+}
+
+.reviewer-meta span {
+    font-size: 13px;
+    color: #94a3b8;
+    display: block;
+    margin-top: 2px;
+}
+
+/* КНОПКА "ОСТАВИТЬ ОТЗЫВ" СНИЗУ */
+.testimonials-action {
+    margin-top: 50px; /* Отступ от сетки до кнопки */
+}
+
+.write-review-btn {
+    display: inline-block;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #0f3b82; /* Синий текст */
+    text-decoration: none;
+    background: #ffffff;
+    border: 2px solid #0f3b82; /* Стильная синяя рамка кнопки */
+    border-radius: 30px;       /* Овальная модная форма */
+    box-shadow: 0 4px 15px rgba(15, 59, 130, 0.05);
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении на кнопку */
+.write-review-btn:hover {
+    background: #0f3b82; /* Кнопка полностью заливается синим */
+    color: #ffffff;      /* Текст становится белым */
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 59, 130, 0.2);
+}
+
+/* АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ */
+@media (max-width: 768px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr; /* В один столбик на смартфонах */
+        gap: 20px;
+    }
+    .review-card {
+        padding: 25px 20px;
+    }
+}
+/* ======================================================
+   MAP
+====================================================== */
+
+#map{
+    padding:100px 8%;
+    background:white;
+    text-align:center;
+}
+
+#map h2 {
+    margin-top: 12px;     /* Почти вплотную прижимаем к верху */
+    margin-bottom: 5px;   /* Минимальный отступ до подзаголовка */
+    color: #0f3b82;       /* Ваш фирменный синий цвет */
+    font-size: 40px;
+}
+
+/* Подзаголовок (Республика Бурятия...) */
+#map p {
+    margin-top: 0;
+    margin-bottom: 30px;  /* Делаем хороший отступ ДО карты, чтобы не было впритык */
+    color: #666;          /* Спокойный серый цвет для второстепенного текста */
+    font-size: 16px;
+}
+
+#map iframe{
+
+    width:100%;
+
+    height:500px;
+
+    border:none;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.12);
+
+}
+
+/* ======================================================
+   CONTACTS
+====================================================== */
+#contacts {
+    padding: 60px 8%; /* Сделали компактные отступы, убрав пустоту */
+    background: #3e78d6; /* Ваш фирменный синий фон */
+    color: white;
+    text-align: center;
+}
+
+#contacts h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 35px; /* Отступ от заголовка до иконок */
+}
+
+/* Строка, выравнивающая контакты горизонтально */
+#contacts .contacts-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px; /* Зазоры между элементами */
+    flex-wrap: wrap; /* Адаптивность для телефонов */
+}
+
+/* Отдельный пункт контакта */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Зазор между круглой иконкой и текстом */
+    font-size: 18px; /* Сделали текст крупнее и читабельнее */
+    font-weight: 500;
+}
+
+/* КРУГЛЫЕ ИКОНКИ ДЛЯ СИНЕГО БЛОКА */
+.contact-icon {
+    width: 44px;
+    height: 44px;
+    /* Делаем легкую полупрозрачную подложку под иконку в стиле Glassmorphism */
+    background: rgba(255, 255, 255, 0.1); 
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%; /* Идеальный круг */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    
+    transition: all 0.3s ease;
+}
+
+/* Эффект интерактива: иконка подсвечивается белым при наведении на пункт */
+.contact-item:hover .contact-icon {
+    background: #ffffff;
+    color: #0f3b82; /* Эмодзи/символ внутри станет контрастным */
+    transform: scale(1.05);
+}
+/* ======================================================
+   FOOTER
+====================================================== */
+.site-footer {
+    background: #092654; /* Чуть более глубокий темно-синий для отделения футера */
+    padding: 25px 8%;
+    text-align: center;
+}
+
+.site-footer p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 4px 0; /* Минимальный зазор до подписи */
+}
+
+.site-footer span {
+    color: rgba(255, 255, 255, 0.5); /* Более мягкий цвет для профессии */
+    font-size: 13px;
+    display: block;
+}
+/* ======================================================
+   WHATSAPP
+====================================================== */
+
+.whatsapp-btn {
+    position: fixed;
+    right: 30px;              /* Тот же отступ от правого края, что и у стрелки */
+    bottom: 95px;             /* Ставим строго НАД стрелочкой (30px + 50px кнопка + 15px зазор) */
+    width: 50px;              /* Точно такой же размер круга */
+    height: 50px;
+    border-radius: 50%;
+    background-color: #25D366;/* Зеленый цвет WhatsApp */
+    z-index: 9999;            /* Вытаскиваем на самый передний план, чтобы не исчезала */
+    
+    /* Центрируем саму иконку/картинку внутри круга */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+#whatsapp-btn {
+    bottom: 95px;             /* 30px отступ + 50px кнопка + 15px зазор */
+    background-color: #25D366;/* Официальный зеленый цвет WhatsApp */
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-btn img {
+    width: 28px;
+    height: 28px;
+    display: block;
+}
+
+/* ======================================================
+   TOP BUTTON
+====================================================== */
+
+#topBtn{
+
+     position: fixed;         /* Фиксируем на экране при скролле */
+    bottom: 30px;            /* Отступ от нижнего края экрана */
+    right: 30px;             /* Отступ от правого края экрана */
+    z-index: 1000;           /* Чтобы кнопка всегда была поверх карты и других блоков */
+    
+    /* Размеры и форма */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;      /* Идеальный круг */
+    
+    /* Цветовая гамма в тон вашего сайта */
+    background-color: #0f3b82; /* Ваш фирменный синий */
+    color: white;            /* Белая стрелочка */
+    border: none;            /* Убираем уродливую стандартную рамку */
+    
+    /* Центрирование стрелки внутри круга */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Шрифт для стрелочки */
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    /* Красивая аккуратная тень для премиального вида */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    
+    /* Плавность при наведении */
+    transition: all 0.3s ease;
+
+}
+
+#topBtn:hover{
+
+   background-color: #1552b3; /* Чуть светлее при наведении */
+    transform: translateY(-3px); /* Кнопка слегка приподнимается */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* ======================================================
+   АНИМАЦИИ
+====================================================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+    opacity .8s ease,
+    transform .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.show .card:nth-child(1){
+    transition-delay:.1s;
+}
+
+.show .card:nth-child(2){
+    transition-delay:.25s;
+}
+
+.show .card:nth-child(3){
+    transition-delay:.4s;
+}
+
+
+/* ======================================================
+   ПЛАВНЫЕ ЭФФЕКТЫ
+====================================================== */
+
+.card,
+.stat,
+.compare,
+.contact-card,
+#bookingForm,
+button,
+.whatsapp{
+
+    transition:all .35s ease;
+
+}
+
+.card:hover{
+
+    transform:
+    translateY(-12px);
+
+}
+
+.stat:hover{
+
+    transform:
+    translateY(-8px);
+
+}
+
+.compare:hover{
+
+    box-shadow:
+    0 35px 70px rgba(14,165,233,.18);
+
+}
+
+
+/* ======================================================
+   AURORA BACKGROUND
+====================================================== */
+
+body{
+
+    position:relative;
+
+    overflow-x:hidden;
+
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    top:-250px;
+
+    left:-220px;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    background:#38bdf8;
+
+    filter:blur(180px);
+
+    opacity:.18;
+
+    z-index:-2;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    right:-250px;
+
+    bottom:-250px;
+
+    width:700px;
+
+    height:700px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    filter:blur(200px);
+
+    opacity:.14;
+
+    z-index:-2;
+
+}
+
+
+/* ======================================================
+   SCROLLBAR
+====================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#edf6ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0ea5e9;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#0284c7;
+
+}
+
+
+/* ======================================================
+   АДАПТИВНОСТЬ
+====================================================== */
+
+@media(max-width:1100px){
+
+.hero{
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:150px 40px 80px;
+
+}
+
+.hero-content{
+
+    width:100%;
+
+    max-width:700px;
+
+}
+
+.hero-content button{
+
+    align-self:center;
+
+}
+
+.hero-image{
+
+    display:none;
+
+}
+
+.cards{
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+}
+
+.stats{
+
+    flex-wrap:wrap;
+
+}
+
+.compare{
+
+    height:450px;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+header{
+
+    width:96%;
+
+    height:auto;
+
+    padding:18px 20px;
+
+    flex-direction:column;
+
+}
+
+header h1{
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+}
+
+nav{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
+
+nav a{
+
+    margin:0;
+
+    font-size:16px;
+
+}
+
+.hero{
+
+    padding:150px 20px 70px;
+
+}
+
+.hero-content{
+
+    padding:35px;
+
+}
+
+.hero h2{
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.card{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.stats{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.stat{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+.compare{
+
+    height:260px;
+
+}
+
+.slider::after{
+
+    width:56px;
+
+    height:56px;
+
+    font-size:22px;
+
+}
+
+#bookingForm{
+
+    padding:30px;
+
+}
+
+#map iframe{
+
+    height:320px;
+
+}
+
+.whatsapp{
+
+    width:60px;
+
+    height:60px;
+
+    font-size:28px;
+
+}
+
+#topBtn{
+
+    width:55px;
+
+    height:55px;
+
+    bottom:100px;
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+.hero h2{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+section{
+
+    padding-left:20px !important;
+
+    padding-right:20px !important;
+
+}
+
+h2{
+
+    font-size:32px;
+
+}
+
+}
+
+@keyframes floatDoctor{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ======================================================
+   АДАПТИВНАЯ ШАПКА
+====================================================== */
+
+@media (max-width: 900px){
+
+    header{
+        top:15px;
+        width:95%;
+        height:auto;
+        padding:15px 20px;
+
+        flex-direction:column;
+        gap:15px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:15px;
+    }
+
+    .hero{
+        padding-top:170px;
+    }
+
+    .hero-content{
+        width:100%;
+        padding:35px;
+        text-align:center;
+    }
+
+    .hero-content button{
+        align-self:center;
+    }
+
+}
+
+/* ======================================================
+   ПОЛНАЯ ЖЕСТКАЯ ФИКСАЦИЯ БЛОКА "О ДОКТОРЕ"
+====================================================== */
+
+/* 1. ГЛАВНЫЙ КОНТЕЙНЕР: Намертво держит лево и право в один ряд */
+.about-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 40px !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
+/* 2. ЛЕВАЯ КОЛОНКА: Текст занимает строго 55% */
+.about-text-column {
+    flex: 0 0 55% !important;
+    max-width: 55% !important;
+    text-align: left !important;
+}
+
+/* 3. ПРАВАЯ КОЛОНКА: Карточки занимают строго 40% и идут в столбик */
+.about-cards-column {
+    flex: 0 0 40% !important;
+    max-width: 40% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+}
+
+/* 4. СТИЛЬ САМИХ КАРТОЧЕК */
+.stat-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 59, 130, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 20px 24px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+    box-shadow: 0 10px 25px rgba(0, 34, 85, 0.03) !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.stat-icon {
+    width: 52px !important;
+    height: 52px !important;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-size: 24px !important;
+    flex-shrink: 0 !important;
+}
+
+.stat-info {
+    text-align: left !important;
+}
+.stat-info h4 {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    color: #0f3b82 !important;
+    margin: 0 !important;
+}
+.stat-info p {
+    font-size: 14px !important;
+    color: #64748b !important;
+    margin: 4px 0 0 0 !important;
+}
+
+/* 5. ТОЧНЫЙ ДИЗАЙН ТЕКСТА В СТИЛЕ НИЖНИХ КАРТОЧЕК */
+.about-text-column h3 {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    color: #0f3b82 !important;
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+    text-align: left !important;
+}
+
+.doctor-badge {
+    display: inline-block !important;
+    color: #0f3b82 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    margin-bottom: 15px !important;
+    opacity: 0.8;
+}
+
+.about-text-column .subtitle {
+    font-size: 15px !important;
+    color: #64748b !important; /* Тот самый цвет */
+    font-style: italic !important;
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    text-align: left !important;
+}
+
+.about-text-column .description {
+    font-size: 15px !important;
+    line-height: 1.6 !important; /* Красивый интервал */
+    color: #64748b !important; /* Цвет как в преимуществах */
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    text-align: left !important;
+}
+
+.specialties-block {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: #64748b !important;
+    border-left: 3px solid #0ea5e9 !important; /* Синяя полоса */
+    padding-left: 15px !important;
+    margin-top: 0 !important;
+    margin-bottom: 30px !important;
+    text-align: left !important;
+}
+
+.specialties-block strong {
+    color: #0f3b82 !important;
+    font-weight: 700 !important;
+}
+
+/* 6. ОТСТУП И СТИЛЬ КНОПКИ */
+.consult-btn {
+    display: inline-block !important; 
+    margin-top: 35px !important; /* Отличный зазор сверху */
+    margin-bottom: 10px !important;
+    padding: 16px 36px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    background: linear-gradient(90deg, #b055ff, #00b0ff) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 6px 20px rgba(0, 176, 255, 0.25) !important;
+    transition: all 0.3s ease !important;
+    text-align: center !important;
+}
+
+.consult-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(0, 176, 255, 0.4) !important;
+}
